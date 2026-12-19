@@ -48,3 +48,7 @@ export default defineConfig(() => {
     },
   };
 });
+export default defineConfig({
+  base: '/Notaire-zitouni-houssam/',
+  // باقي الإعدادات كما هي
+})
